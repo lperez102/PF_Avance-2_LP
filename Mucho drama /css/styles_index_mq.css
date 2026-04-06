@@ -1,0 +1,519 @@
+/* =======================================================
+   TABLET Y MOBILE GENERAL
+   Empieza en 768px hacia abajo
+   ======================================================= */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+
+  header {
+    padding: 0.7rem 2%;
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0;
+  }
+
+  .menu .logo {
+    width: 7.5rem;
+    min-width: 0;
+    max-width: none;
+  }
+
+  .menu .logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .menu ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem 0.9rem;
+    padding: 0;
+    margin: 0;
+    max-width: 32rem;
+  }
+
+  .menu ul li a {
+    font-size: 0.72rem;
+    letter-spacing: 0.02rem;
+    padding-bottom: 0.08rem;
+  }
+
+  /* MAIN */
+
+  main {
+    overflow-x: hidden;
+  }
+
+  /* HERO */
+
+  .hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 2.5rem 7%;
+  }
+
+  .hero-imagen {
+    flex: 0 0 10.5rem;
+    width: 10.5rem;
+    max-width: none;
+    display: flex;
+    justify-content: center;
+  }
+
+  .hero-imagen img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+  }
+
+  .hero-texto {
+    flex: 0 1 18rem;
+    max-width: 18rem;
+    width: auto;
+    padding-top: 0;
+    margin: 0;
+    text-align: left;
+  }
+
+  .hero-texto h1 {
+    font-size: 0.98rem;
+    line-height: 1.18;
+    margin-bottom: 0.45rem;
+    text-align: left;
+  }
+
+  .hero-texto p {
+    font-size: 0.78rem;
+    line-height: 1.42;
+    margin-bottom: 0.45rem;
+    text-align: left;
+  }
+
+  .hero-texto .btn {
+    display: inline-block;
+    margin-top: 0.2rem;
+    font-size: 0.66rem;
+    padding: 0.42rem 0.78rem;
+  }
+
+  /* PUBLICACIONES */
+
+  .publicaciones-header {
+    padding: 1rem 5% 0.85rem;
+    text-align: center;
+  }
+
+  .publicaciones-contenido {
+    padding: 1rem 5%;
+  }
+
+  .tag {
+    font-size: 0.65rem;
+    padding: 0.38rem 0.72rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .publicaciones h2 {
+    font-size: 1.3rem;
+  }
+
+  .grid-publicaciones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .post {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .post img {
+    width: 100%;
+    margin: 0 0 0.45rem;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  .categoria {
+    font-size: 0.68rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .post h3 {
+    font-size: 0.9rem;
+    line-height: 1.18;
+    margin-bottom: 0.18rem;
+  }
+
+  .post-cta {
+    font-size: 0.76rem;
+    padding-top: 0.25rem;
+  }
+
+  /* ACTUALIDAD */
+
+  .actualidad {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0.2rem;
+    padding: 0.5rem 5%;
+  }
+
+  .estrenos,
+  .noticias {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .estrenos {
+    margin-bottom: 0;
+  }
+
+  .estrenos h2,
+  .noticias h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+  }
+
+  /* ESTRENOS */
+
+  .estreno {
+    display: grid;
+    grid-template-columns: 8.8rem 1fr;
+    grid-template-areas:
+      "fecha fecha"
+      "imagen info";
+    gap: 0.55rem 0.9rem;
+    align-items: start;
+    padding: 0.6rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .estreno:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: none;
+  }
+
+  .fecha {
+    grid-area: fecha;
+    display: flex;
+    align-items: baseline;
+    gap: 0.3rem;
+    text-align: left;
+    margin: 0;
+  }
+
+  .dia {
+    font-size: 1.3rem;
+    line-height: 1;
+  }
+
+  .mes,
+  .ano {
+    font-size: 0.68rem;
+    line-height: 1;
+  }
+
+  .estreno img {
+    grid-area: imagen;
+    width: 100%;
+    max-width: 8.8rem;
+    height: 6.3rem;
+    object-fit: cover;
+    margin: 0;
+  }
+
+  .info-estreno {
+    grid-area: info;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .info-estreno .categoria {
+    font-size: 0.64rem;
+    margin: 0 0 0.12rem 0;
+  }
+
+  .info-estreno h3 {
+    font-size: 0.82rem;
+    line-height: 1.14;
+    margin: 0 0 0.18rem 0;
+  }
+
+  .info-estreno p:last-child {
+    font-size: 0.76rem;
+    line-height: 1.32;
+    margin: 0;
+  }
+
+  /* NOTICIAS */
+
+  .noticias {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0.5rem 0 3rem 0;
+    padding: 0;
+  }
+
+  .noticias h2 {
+    margin: 0;
+  }
+
+  .noticia {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0;
+  }
+
+  .noticia h3 {
+    font-size: 0.92rem;
+    line-height: 1.18;
+    margin: 0 0 0.4rem 0;
+  }
+
+  .noticia p {
+    font-size: 0.82rem;
+    line-height: 1.38;
+    margin: 0 0 0.65rem 0;
+  }
+
+  .noticia .btn {
+    font-size: 0.66rem;
+    padding: 0.42rem 0.75rem;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 0.8rem 5%;
+  }
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .redes {
+    display: flex;
+    gap: 0.7rem;
+  }
+
+  .redes img {
+    width: 0.9rem;
+  }
+
+  .footer-menu ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.4rem 0.9rem;
+  }
+
+  .footer-menu a {
+    font-size: 0.64rem;
+  }
+
+  .footer hr {
+    margin: 0.7rem 0;
+  }
+
+  .footer-bottom {
+    text-align: left;
+  }
+
+  .footer-bottom p {
+    font-size: 0.58rem;
+  }
+}
+
+
+/* =======================================================
+   MOBILE
+   Empieza en 600px hacia abajo
+   Aquí van SOLO los cambios extra para celular
+   ======================================================= */
+
+@media (max-width: 600px) {
+
+  /* HEADER */
+
+  header {
+    padding: 1rem;
+  }
+
+  .menu {
+    gap: 1rem;
+  }
+
+  .menu ul {
+    gap: 0.1rem 1.2rem;
+  }
+
+  .menu ul li a {
+    font-size: 0.72rem;
+    letter-spacing: 0.02rem;
+    padding-bottom: 0.07rem;
+  }
+
+  /* HERO */
+
+  .hero {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem 7%;
+  }
+
+  .hero-imagen {
+    width: 100%;
+    max-width: 14rem;
+    flex: none;
+  }
+
+  .hero-imagen img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .hero-texto {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-texto h1 {
+    font-size: 1.2rem;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: var(--gris-texto);
+  }
+
+  .destacado {
+    display: block;
+    font-weight: 800;
+    color: var(--negro);
+  }
+
+  .hero-texto p {
+    font-size: 0.7rem;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+    text-align: center;
+    color: var(--gris-texto);
+  }
+
+  /* PUBLICACIONES */
+
+  .grid-publicaciones {
+    grid-template-columns: 1fr;
+  }
+
+  /* ESTRENOS */
+
+  .estreno {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .fecha {
+    justify-content: center;
+  }
+
+  .estreno img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 12rem;
+    height: auto;
+  }
+
+  /* WHATSAPP */
+
+  .whatsapp-float {
+    position: fixed;
+    width: 48px;
+    height: 48px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .whatsapp-float img {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* FOOTER */
+
+  .footer-top {
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .footer-menu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.4rem 0.9rem;
+  }
+
+  .footer-menu a {
+    font-size: 0.64rem;
+  }
+
+  .footer hr {
+    margin: 0.7rem 0;
+  }
+
+  .footer-bottom {
+    text-align: left;
+  }
+
+  .footer-bottom p {
+    font-size: 0.58rem;
+  }
+}
+
+.noticias {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin: 0.5rem 0 3rem 0;
+    padding: 0;
+    margin-top: 2rem;
+  }
